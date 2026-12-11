@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | Interactive To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app-container">
+    <header class="app-header">
+      <h1>TaskFlow</h1>
+      <p>Organize your daily tasks — saved automatically in your browser.</p>
+    </header>
+
+    <!-- Task Input Form -->
+    <form id="todo-form" class="input-group">
+      <input 
+        type="text" 
+        id="todo-input" 
+        placeholder="Add a new task (e.g., Solve 2 LeetCode problems)..." 
+        autocomplete="off" 
+        required
+      >
+      <button type="submit" class="add-btn">Add</button>
+    </form>
+
+    <!-- Counter & Filter Buttons (All / Active / Done) -->
+    <div class="controls">
+      <p id="task-counter">0 left</p>
+      <div class="filters">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="active">Active</button>
+        <button type="button" class="filter-btn" data-filter="done">Done</button>
+      </div>
+    </div>
+
+    <!-- Empty List (Populated by app.js) -->
+    <ul id="todo-list" class="todo-list"></ul>
+
+    <!-- Clear Completed Action -->
+    <footer class="app-footer">
+      <button type="button" id="clear-completed" class="clear-btn">Clear completed</button>
+    </footer>
+  </main>
+</body>
+</html>
